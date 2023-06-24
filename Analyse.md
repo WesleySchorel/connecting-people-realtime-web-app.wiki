@@ -8,6 +8,12 @@ Om te oefenen met sockets hebben we alle drie in de deeltaak: https://github.com
 ## Oplossing voor opdrachtgever
 Ook hebben wij allemaal schetsen gemaakt met onze docent Suus om te kijken naar welke functie wij zouden kunnen toevoegen. In deze schetsen kwamen wij erachter dat het best lastig is om een realtime functie te maken voor vervoerregio. Wij hadden verschillende dingen bedacht maar zijn er uitgekomen dat wij of een chat willen maken of een functie dat je de checkboxes live mee kan volgen.
 
+### Livechat
+Voor onze opdrachtgever is een livechat de ideale oplossing, aangezien het hen in staat stelt om directe en realtime communicatie met partners en developers mogelijk te maken. Door het implementeren van een livechatfunctie kunnen ze snel vragen beantwoorden en problemen oplossen.
+
+### Cirkeldiagram
+Een cirkeldiagram is handig voor de eindgebruiker omdat je visueel kan zien hoeveel criteria op een pagina is afgewerkt. Het zorgt er ook voor dat je de voortgang makkelijk kan bijhouden. Dus dit is goed voor de eindgebruiker en voor de opdrachtgever.
+
 ## Projectboard
 Wij hebben voor deze leertaak een nieuw projectboard gemaakt. De vorige sprint ging het werken met een projectboard goed dus we hebben er weer gebruik van gemaakt. We hebben met zijn drieën nagegaan wat er nog moest gebeuren op de website en aan de hand hiervan nieuwe taken opgesteld en hier issues van gemaakt. We hadden bijvoorbeeld feedback gehad om bepaalde functies toe te voegen en aanpassingen te maken aan onder andere de navigatiebalk.. https://github.com/users/RickVellingaa/projects/3 
 
