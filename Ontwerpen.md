@@ -1,5 +1,6 @@
 # 🎨 Ontwerpen
 
+## Idee generatie
 We zijn met de ontwerpfase gestart door een brainstorm sessie te houden op papier met ons team en onze docent Suus. Hier kwamen verschillende ideeën naar voren, om meer ideeën op te doen zijn zijn we 4x van papier gewisseld om door gegaan op elkaars ideeën. Dit deden we om om gedachten en processen te verkennen. De twee ideeen die het best paste bij de belangen van de eindgebruiker de oplossing voor onze opdrachtgever Vervoerregio Amsterdam waren een progressiebar in de vorm van een cirkel diagram overzicht voor alle partners of een live chat. Hieronder staan de schetsen:
 ![a](https://github.com/RickVellingaa/connecting-people-realtime-web-app/assets/112857487/130c4f48-bb1f-47db-8f4a-4f2b41b13780)
 ![aa](https://github.com/RickVellingaa/connecting-people-realtime-web-app/assets/112857487/1295b97f-e190-47c1-a3e7-e718d8299934)
