@@ -18,6 +18,9 @@ Nadat iedereen tevreden was hebben we de schetsen hi-fi uitgewerkt in Figma. Hie
 
 Met deze Figma designs hebben wij de cirkel diagram uitgelegd aan de opdrachtgever. Dit hebben wij met het figma design gedaan aangezien wij nog niet de nieuwe checks konden posten waardoor de cirkel diagram niet updaten en dus ook niet de verschillende kleuren van het diagram konden laten zien,
 
+![image](https://github.com/WesleySchorel/connecting-people-realtime-web-app/assets/112857487/2f0aa24c-a0fc-42c5-a787-522050d77694)
+
+
 ## Live chat:
 ![image](https://github.com/RickVellingaa/connecting-people-realtime-web-app/assets/112857487/d46f8030-40ee-49b4-aa89-655d04367270)
 
