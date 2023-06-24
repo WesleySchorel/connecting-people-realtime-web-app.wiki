@@ -2,7 +2,11 @@
 
 ## User test
 
-Voor de usertest heb ik een test gedaan met mijn zus (Rick's zus) aangezien zij mediavormgever is. In deze usertest heb ik haar gevraagd om door onze website te lopen en ervoor te zorgen dat zij een bericht ging typen in de chatbot. Uit de test kwam als resultaat dat de chatbot knop onderaan de pagina niet echt heel duidelijk te zien was voor iedereen, daarom hebben wij de kleur van de knop veranderd van grijs naar blauw zodat het beter te zien was. Voor de rest was het wel gelukt om een bericht in de chatbot te versturen.
+Voor de usertest hebben we met getest met Rick's zus en Wesley zijn broer. In deze usertests hebben we gevraagd om door onze website te lopen en ervoor te zorgen dat ze een bericht ging typen in de chat. Uit de test kwam als resultaat dat de chat knop onderaan de pagina niet echt heel duidelijk te zien was voor iedereen, daarom hebben wij de kleur van de knop veranderd van grijs naar blauw zodat het beter te zien was. Voor de rest was het wel gelukt om een bericht in de chat te versturen.
+
+We hebben ook met de opdrachtgever getest. De opdrachtgever snapte hoe je de website kon gebruiken. De cirkeldiagrammen hebben we duidelijker gemaakt door een schets en design te laten zien hoe de cirkel diagrammen werken. 
+![image](https://github.com/WesleySchorel/connecting-people-realtime-web-app/assets/112857487/9d62dc8d-2f00-48e9-a344-75b43d761723)
+
 
 ## Performance test
 
