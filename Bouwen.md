@@ -1,7 +1,7 @@
 # Bouwen
 
 ## Socket Chat
-Tijdens het bouwen van de chat lukte het eerst niet goed om de chat werkend te krijgen. Na het lezen van voorbeelden en het puzzelen met code lukte het onze chat werkend te krijgen via socket.io
+Tijdens het bouwen van de chat lukte het eerst niet goed om de chat werkend te krijgen. Na het lezen van voorbeelden uit de socket.io documentatie en het puzzelen met code lukte het onze chat werkend te krijgen via socket.io
 
 ## Chat & UI States
 
